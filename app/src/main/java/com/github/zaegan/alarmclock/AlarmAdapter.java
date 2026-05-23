@@ -9,7 +9,7 @@ import android.widget.TextView;
 import androidx.annotation.NonNull;
 import androidx.recyclerview.widget.RecyclerView;
 
-import com.google.android.material.materialswitch.MaterialSwitch;
+import com.google.android.material.switchmaterial.SwitchMaterial;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -83,7 +83,7 @@ public class AlarmAdapter extends RecyclerView.Adapter<AlarmAdapter.VH> {
     static class VH extends RecyclerView.ViewHolder {
         final TextView       tvTime;
         final TextView       tvLabel;
-        final MaterialSwitch swEnabled;
+        final SwitchMaterial swEnabled;
         VH(@NonNull View v) {
             super(v);
             tvTime    = v.findViewById(R.id.tvTime);
