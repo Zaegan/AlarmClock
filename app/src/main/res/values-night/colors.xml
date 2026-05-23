@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#5C6BC0</color>          <!-- Indigo 400 -->
+    <color name="colorPrimaryVariant">#3949AB</color>
+    <color name="colorBackground">#121212</color>
+    <color name="colorSurface">#1E1E1E</color>
+    <color name="colorOnSurface">#E0E0E0</color>
+
+    <color name="dialogButtonText">#E0E0E0</color>
+</resources>

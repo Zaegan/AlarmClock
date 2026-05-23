@@ -1,0 +1,13 @@
+{
+    "type": "android-native",
+    "app_name": "Alarmclock",
+    "compile_sdk": 35,
+    "target_sdk": 35,
+    "min_sdk": 26,
+    "dependencies": [
+        "androidx.appcompat:appcompat:1.6.1",
+        "com.google.android.material:material:1.11.0",
+        "androidx.constraintlayout:constraintlayout:2.1.4",
+        "androidx.recyclerview:recyclerview:1.3.2"
+    ]
+}

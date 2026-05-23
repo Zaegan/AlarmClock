@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+        Per /home/claudedev/docs/android-app-spec.md §1.3:
+        colorPrimary must be readable as text (used as toolbar bg + Material
+        widget text by default), colorOnPrimary explicit, custom dialog
+        button style decouples dialog buttons from colorPrimary.
+    -->
+    <color name="colorPrimary">#3949AB</color>          <!-- Indigo 600 -->
+    <color name="colorPrimaryDark">#283593</color>      <!-- Indigo 800 -->
+    <color name="colorPrimaryVariant">#283593</color>
+    <color name="colorOnPrimary">#FFFFFF</color>
+    <color name="colorAccent">#FF8A65</color>           <!-- Warm coral -->
+
+    <color name="colorBackground">#F5F5F5</color>
+    <color name="colorSurface">#FFFFFF</color>
+    <color name="colorOnSurface">#212121</color>
+
+    <!-- Dialog button text color (decoupled from colorPrimary per spec). -->
+    <color name="dialogButtonText">#212121</color>
+</resources>

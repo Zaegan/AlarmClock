@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alarmclock — Privacy Policy</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      background: #0d0d0d;
+      color: #c0c0c0;
+      max-width: 720px;
+      margin: 60px auto;
+      padding: 0 24px;
+      line-height: 1.8;
+    }
+    h1 { color: #e8e8e8; letter-spacing: 4px; font-weight: 200; font-size: 24px; }
+    h2 { color: #777; letter-spacing: 2px; font-weight: 400; font-size: 14px; margin-top: 40px; }
+    p, li { color: #888; font-size: 13px; }
+    a  { color: #555; }
+    code { font-family: 'Courier New', monospace; color: #aaa; }
+    .updated { color: #444; font-size: 11px; letter-spacing: 2px; margin-bottom: 48px; }
+  </style>
+</head>
+<body>
+
+  <h1>Alarmclock</h1>
+  <p class="updated">Privacy Policy · Last updated: May 2026</p>
+
+  <h2>Overview</h2>
+  <p>
+    Alarmclock is a local alarm clock application for Android. It is designed
+    to collect no data about you. Everything the app stores stays on your
+    device.
+  </p>
+
+  <h2>Data we collect</h2>
+  <p>
+    None. Alarmclock does not collect, transmit, store, or share any personal
+    information, usage data, analytics, or telemetry. There are no servers,
+    no accounts, and no network connections made by this application.
+  </p>
+
+  <h2>What is stored on your device</h2>
+  <p>
+    Alarmclock stores only the data required to make alarms work, locally in
+    private SharedPreferences:
+  </p>
+  <ul>
+    <li>Your alarm list — for each alarm, the time, optional label, and whether it is enabled.</li>
+    <li>Your theme preference (light / dark / system default).</li>
+  </ul>
+  <p>
+    No history of past firings or interactions is kept. Nothing is uploaded.
+  </p>
+
+  <h2>Permissions</h2>
+  <p>
+    Alarmclock requests the following permissions, all used exclusively for
+    scheduling and surfacing alarms on this device:
+  </p>
+  <ul>
+    <li><code>USE_EXACT_ALARM</code> / <code>SCHEDULE_EXACT_ALARM</code> — schedule alarms to fire at the exact time you set, even when the device is in Doze.</li>
+    <li><code>POST_NOTIFICATIONS</code> — show the notification that accompanies a ringing alarm (Android 13+).</li>
+    <li><code>WAKE_LOCK</code> — keep the CPU running just long enough to surface the alarm screen when an alarm fires.</li>
+    <li><code>VIBRATE</code> — vibrate during a ringing alarm.</li>
+    <li><code>RECEIVE_BOOT_COMPLETED</code> — re-schedule enabled alarms after the device reboots, so a restart doesn't silently lose them.</li>
+    <li><code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code> — hold the ringtone in a foreground service while an alarm is firing (Android 14 requires this for audible alarms).</li>
+  </ul>
+  <p>
+    Alarmclock does not request internet, contacts, files, camera, location,
+    or any other device permission.
+  </p>
+
+  <h2>Third-party services</h2>
+  <p>
+    Alarmclock does not integrate with any third-party services, advertising
+    networks, analytics platforms, or crash reporting tools. However, as with
+    all apps distributed through Google Play, Google may collect certain
+    device and crash information through Google Play Services in accordance
+    with
+    <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>.
+    This data collection is outside of Alarmclock's control and is not
+    initiated by the app itself.
+  </p>
+  <p>
+    Users who wish to avoid this entirely can sideload Alarmclock by
+    downloading the latest release APK directly from the
+    <a href="https://github.com/Zaegan/Alarmclock">GitHub repository</a>
+    instead of installing through Google Play.
+  </p>
+
+  <h2>Open source</h2>
+  <p>
+    Alarmclock is fully open source. You can inspect the complete source code
+    at <a href="https://github.com/Zaegan/Alarmclock">github.com/Zaegan/Alarmclock</a>.
+  </p>
+
+  <h2>Contact</h2>
+  <p>
+    If you have any questions about this privacy policy, you can open an
+    issue on the GitHub repository linked above.
+  </p>
+
+</body>
+</html>

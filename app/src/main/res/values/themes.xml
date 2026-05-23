@@ -1,0 +1,38 @@
+<resources>
+    <style name="Theme.Alarmclock" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryVariant">@color/colorPrimaryVariant</item>
+        <item name="colorOnPrimary">@color/colorOnPrimary</item>
+        <item name="colorSecondary">@color/colorAccent</item>
+        <item name="colorSecondaryVariant">@color/colorAccent</item>
+        <item name="colorOnSecondary">@color/colorOnPrimary</item>
+        <item name="android:colorBackground">@color/colorBackground</item>
+        <item name="colorSurface">@color/colorSurface</item>
+        <item name="colorOnSurface">@color/colorOnSurface</item>
+        <item name="android:windowLightStatusBar">true</item>
+
+        <!-- App-spec §1.3: decouple dialog buttons from colorPrimary. -->
+        <item name="materialAlertDialogTheme">@style/Theme.Alarmclock.AlertDialog</item>
+    </style>
+
+    <!-- Variant used for the full-screen alarm-firing activity: no
+         action bar (we don't have one anyway), translucent status bar
+         feel optional — keep the standard look for now. -->
+    <style name="Theme.Alarmclock.Firing" parent="Theme.Alarmclock">
+        <item name="android:statusBarColor">@color/colorPrimaryDark</item>
+    </style>
+
+    <style name="Theme.Alarmclock.AlertDialog"
+           parent="ThemeOverlay.MaterialComponents.MaterialAlertDialog">
+        <item name="buttonBarPositiveButtonStyle">@style/Theme.Alarmclock.DialogButton</item>
+        <item name="buttonBarNegativeButtonStyle">@style/Theme.Alarmclock.DialogButton</item>
+        <item name="buttonBarNeutralButtonStyle">@style/Theme.Alarmclock.DialogButton</item>
+    </style>
+
+    <style name="Theme.Alarmclock.DialogButton"
+           parent="Widget.MaterialComponents.Button.TextButton.Dialog">
+        <item name="android:textColor">@color/dialogButtonText</item>
+    </style>
+
+    <style name="ToolbarPopupTheme" parent="ThemeOverlay.AppCompat.Light" />
+</resources>

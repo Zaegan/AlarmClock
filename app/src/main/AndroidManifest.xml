@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!--
+        Exact-alarm permissions (split across Android versions):
+          USE_EXACT_ALARM        Android 14+, auto-granted to clock apps
+          SCHEDULE_EXACT_ALARM   Android 12/13, user-grantable
+    -->
+    <uses-permission android:name="android.permission.USE_EXACT_ALARM" />
+    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM"
+                     android:maxSdkVersion="33" />
+
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <uses-permission android:name="android.permission.VIBRATE" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK" />
+
+    <!--
+        Portrait lock without filtering out landscape-only devices (TVs, cars).
+        Per /home/claudedev/docs/android-app-spec.md §1.2.
+    -->
+    <uses-feature
+        android:name="android.hardware.screen.portrait"
+        android:required="false" />
+
+    <application
+        android:allowBackup="false"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Alarmclock">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!--
+            Full-screen activity surfaced when an alarm fires.
+            launchMode + taskAffinity keep it out of the main task stack,
+            so dismissing the alarm doesn't navigate into MainActivity.
+        -->
+        <activity
+            android:name=".AlarmFiringActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:launchMode="singleInstance"
+            android:taskAffinity=""
+            android:excludeFromRecents="true"
+            android:showWhenLocked="true"
+            android:turnScreenOn="true"
+            android:theme="@style/Theme.Alarmclock.Firing" />
+
+        <!--
+            Foreground service that holds the ringtone + vibration while an
+            alarm is firing. mediaPlayback type per Google's guidance for
+            alarm clocks under Android 14 FGS-type enforcement.
+        -->
+        <service
+            android:name=".AlarmService"
+            android:exported="false"
+            android:foregroundServiceType="mediaPlayback" />
+
+        <!--
+            Receives the alarm PendingIntent broadcast. Not exported — only
+            our own scheduled PendingIntents target it.
+        -->
+        <receiver
+            android:name=".AlarmReceiver"
+            android:exported="false" />
+
+        <!--
+            Reschedules enabled alarms after device reboot. Listens for
+            both the standard BOOT_COMPLETED and the locked variant (for
+            direct-boot-aware devices that fire it earlier).
+        -->
+        <receiver
+            android:name=".BootReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+                <action android:name="android.intent.action.LOCKED_BOOT_COMPLETED" />
+                <action android:name="android.intent.action.QUICKBOOT_POWERON" />
+                <action android:name="com.htc.intent.action.QUICKBOOT_POWERON" />
+            </intent-filter>
+        </receiver>
+
+    </application>
+</manifest>

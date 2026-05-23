@@ -1,0 +1,57 @@
+<resources>
+    <string name="app_name">Alarmclock</string>
+
+    <!-- Empty state -->
+    <string name="empty_list">No alarms yet.\nTap + to add one.</string>
+
+    <!-- Add / edit dialog -->
+    <string name="new_alarm">New alarm</string>
+    <string name="edit_alarm">Edit alarm</string>
+    <string name="label_hint">Label (optional)</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="dismiss">Dismiss</string>
+
+    <!-- Delete confirmation -->
+    <string name="delete">Delete</string>
+    <string name="delete_title">Delete alarm?</string>
+    <string name="delete_message_fmt">The alarm at %1$s will be removed.</string>
+
+    <!-- "Next fire" toast -->
+    <string name="next_fire_soon">Alarm will fire shortly.</string>
+    <string name="next_fire_minutes_fmt">Alarm in %1$d minutes.</string>
+    <string name="next_fire_hours_minutes_fmt">Alarm in %1$d hours %2$d minutes.</string>
+
+    <!-- Fire screen -->
+    <string name="snooze">Snooze (9 min)</string>
+    <string name="alarm_firing_fallback_title">Alarm</string>
+
+    <!-- Notification (alarm-firing channel) -->
+    <string name="notif_channel_firing">Alarm firing</string>
+    <string name="notif_channel_firing_desc">Notification shown while an alarm is ringing.</string>
+    <string name="notif_firing_title">Alarm</string>
+    <string name="notif_firing_text">Tap to open the alarm screen.</string>
+
+    <!-- Exact-alarm permission flow (Android 12/13 only) -->
+    <string name="exact_alarms_title">Allow exact alarms</string>
+    <string name="exact_alarms_message">For your alarms to fire on time, this app needs the system\'s exact-alarm permission.</string>
+    <string name="open_settings">Open settings</string>
+    <string name="exact_alarms_settings_unavailable">Couldn\'t open exact-alarm settings on this device.</string>
+
+    <!-- Theme picker -->
+    <string name="theme_dialog_title">Theme</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="theme_system">System default</string>
+
+    <!-- Menu -->
+    <string name="menu_theme">Theme</string>
+    <string name="menu_privacy">Privacy Policy</string>
+    <string name="menu_rate">Rate this App</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_add_alarm">Add alarm</string>
+
+    <!-- Privacy policy URL -->
+    <string name="privacy_policy_url">https://zaegan.github.io/Alarmclock/privacy.html</string>
+</resources>

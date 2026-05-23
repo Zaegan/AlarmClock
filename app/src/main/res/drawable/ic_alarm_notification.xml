@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24"
+    android:tint="#FFFFFF">
+
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M12,4 A8,8,0,1,0,12,20 A8,8,0,1,0,12,4 Z M12,6 A6,6,0,1,1,12,18 A6,6,0,1,1,12,6 Z" />
+
+    <!-- Bells -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M4,4 L7,6 L5.5,7.5 L3,5.5 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M20,4 L17,6 L18.5,7.5 L21,5.5 Z" />
+
+    <!-- Hands -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M11.5,12 L11.5,8 L12.5,8 L12.5,12 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M11.5,12 L8,13.5 L8.5,14.5 L12,13 Z" />
+</vector>
